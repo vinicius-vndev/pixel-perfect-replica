@@ -1,3 +1,3 @@
-Micro saas para agendamentos de esteticas aitomitivas.
+Micro saas para agendamentos de esteticas automotivas.
 
-criado usando inteligencia artificial
+criado usando inteligencia artificial.
